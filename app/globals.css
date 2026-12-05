@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+:root,
+html[data-season="winter"] {
+  --bg-base: #060b14;
+  --bg-glow-1: rgba(56, 189, 248, 0.16);
+  --bg-glow-2: rgba(14, 165, 233, 0.1);
+  --surface: rgba(13, 21, 36, 0.68);
+  --surface-strong: rgba(15, 23, 42, 0.92);
+  --border-subtle: rgba(148, 163, 184, 0.18);
+  --border-accent: rgba(56, 189, 248, 0.42);
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+  --accent-strong: #0284c7;
+  --accent-contrast: #04101d;
+  --gradient-from: #e0f2fe;
+  --gradient-to: #38bdf8;
+  --shadow-glow: 0 0 40px -12px rgba(56, 189, 248, 0.35);
+}
+
+html[data-season="autumn"] {
+  --bg-base: #110906;
+  --bg-glow-1: rgba(249, 115, 22, 0.18);
+  --bg-glow-2: rgba(220, 38, 38, 0.12);
+  --surface: rgba(28, 16, 11, 0.72);
+  --surface-strong: rgba(34, 19, 13, 0.94);
+  --border-subtle: rgba(251, 146, 60, 0.18);
+  --border-accent: rgba(251, 146, 60, 0.45);
+  --text-primary: #fef7ed;
+  --text-secondary: #fed7aa;
+  --text-muted: #c29b82;
+  --accent: #f97316;
+  --accent-soft: rgba(249, 115, 22, 0.16);
+  --accent-strong: #ea580c;
+  --accent-contrast: #1c0b04;
+  --gradient-from: #fde68a;
+  --gradient-to: #f97316;
+  --shadow-glow: 0 0 40px -12px rgba(249, 115, 22, 0.38);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  transition: background-color 450ms ease, color 300ms ease;
+}
+
+.seasonal-backdrop {
+  background-image:
+    radial-gradient(circle at 18% 18%, var(--bg-glow-1), transparent 45%),
+    radial-gradient(circle at 82% 78%, var(--bg-glow-2), transparent 45%);
+  transition: background-image 450ms ease;
+}
+
+.seasonal-surface {
+  background-color: var(--surface);
+  border-color: var(--border-subtle);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition:
+    background-color 400ms ease,
+    border-color 400ms ease,
+    box-shadow 400ms ease;
+}
+
+.seasonal-gradient-text {
+  background-image: linear-gradient(120deg, var(--gradient-from), var(--gradient-to));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.page-transition {
+  animation: pageEnter 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition {
+    animation: none;
+  }
+}

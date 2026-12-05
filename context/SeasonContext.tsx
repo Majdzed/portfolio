@@ -9,42 +9,65 @@ import React, {
   useSyncExternalStore,
 } from "react";
 
-export type Season = "winter" | "autumn";
+export type Season = "winter" | "spring" | "summer" | "fall";
+
+export const SEASON_ORDER: Season[] = ["winter", "spring", "summer", "fall"];
 
 interface SeasonMeta {
   id: Season;
   label: string;
+  shortLabel: string;
   tagline: string;
-  ambientLabel: string;
 }
 
 export const SEASON_META: Record<Season, SeasonMeta> = {
   winter: {
     id: "winter",
     label: "Winter",
+    shortLabel: "Snow",
     tagline: "Snowfall Edition",
-    ambientLabel: "Crisp snowfall · Frost palette",
   },
-  autumn: {
-    id: "autumn",
-    label: "Autumn",
+  spring: {
+    id: "spring",
+    label: "Spring",
+    shortLabel: "Spring",
+    tagline: "Sakura Blossom Edition",
+  },
+  summer: {
+    id: "summer",
+    label: "Summer",
+    shortLabel: "Summer",
+    tagline: "Firefly Dusk Edition",
+  },
+  fall: {
+    id: "fall",
+    label: "Fall",
+    shortLabel: "Fall",
     tagline: "Falling Leaves Edition",
-    ambientLabel: "Drifting leaves · Amber palette",
   },
 };
 
+function isValidSeason(value: string | null): value is Season {
+  return (
+    value === "winter" ||
+    value === "spring" ||
+    value === "summer" ||
+    value === "fall"
+  );
+}
+
 function detectSeasonFromDate(date: Date = new Date()): Season {
-  const month = date.getMonth(); // 0 = Jan, 8 = Sep, 10 = Nov
-  if (month >= 8 && month <= 10) {
-    return "autumn";
-  }
+  const month = date.getMonth(); // 0 = Jan ... 11 = Dec
+  if (month >= 2 && month <= 4) return "spring";
+  if (month >= 5 && month <= 7) return "summer";
+  if (month >= 8 && month <= 10) return "fall";
   return "winter";
 }
 
 interface SeasonContextValue {
   season: Season;
   setSeason: (season: Season) => void;
-  toggleSeason: () => void;
+  cycleSeason: () => void;
   meta: SeasonMeta;
 }
 
@@ -64,9 +87,8 @@ function subscribeToSeason(callback: () => void): () => void {
 
 function getClientSeasonSnapshot(): Season {
   const saved = window.localStorage.getItem(STORAGE_KEY);
-  if (saved === "winter" || saved === "autumn") {
-    return saved;
-  }
+  if (saved === "autumn") return "fall";
+  if (isValidSeason(saved)) return saved;
   return detectSeasonFromDate();
 }
 
@@ -92,18 +114,20 @@ export function SeasonProvider({ children }: { children: React.ReactNode }) {
     window.dispatchEvent(new Event(SEASON_EVENT));
   }, []);
 
-  const toggleSeason = useCallback(() => {
-    setSeason(season === "winter" ? "autumn" : "winter");
+  const cycleSeason = useCallback(() => {
+    const idx = SEASON_ORDER.indexOf(season);
+    const next = SEASON_ORDER[(idx + 1) % SEASON_ORDER.length];
+    setSeason(next);
   }, [season, setSeason]);
 
   const value = useMemo<SeasonContextValue>(
     () => ({
       season,
       setSeason,
-      toggleSeason,
+      cycleSeason,
       meta: SEASON_META[season],
     }),
-    [season, setSeason, toggleSeason]
+    [season, setSeason, cycleSeason]
   );
 
   return (

@@ -6,15 +6,29 @@ import { usePathname } from "next/navigation";
 import {
   ChevronDown,
   ExternalLink,
+  Flower2,
   Leaf,
   Mail,
   Menu,
   Share2,
   Snowflake,
+  Sun,
   X,
 } from "lucide-react";
-import { useSeason } from "@/context/SeasonContext";
+import { useSeason, type Season } from "@/context/SeasonContext";
 import { GithubIcon, LinkedinIcon } from "@/components/Icons";
+
+const SEASON_OPTIONS: {
+  id: Season;
+  label: string;
+  title: string;
+  icon: React.ComponentType<{ className?: string }>;
+}[] = [
+  { id: "winter", label: "Snow", title: "Winter · Snowfall", icon: Snowflake },
+  { id: "spring", label: "Spring", title: "Spring · Sakura Blossoms", icon: Flower2 },
+  { id: "summer", label: "Summer", title: "Summer · Firefly Dusk", icon: Sun },
+  { id: "fall", label: "Fall", title: "Fall · Falling Leaves", icon: Leaf },
+];
 
 const NAV_LINKS = [
   { label: "Web Projects", href: "/web-projects" },
@@ -242,41 +256,31 @@ export default function Navbar() {
               borderColor: "var(--border-subtle)",
             }}
           >
-            <button
-              type="button"
-              onClick={() => setSeason("winter")}
-              aria-pressed={season === "winter"}
-              className="flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-medium transition-all"
-              style={{
-                backgroundColor:
-                  season === "winter" ? "var(--accent)" : "transparent",
-                color:
-                  season === "winter"
-                    ? "var(--accent-contrast)"
-                    : "var(--text-muted)",
-              }}
-            >
-              <Snowflake className="h-3.5 w-3.5" />
-              <span>Snow</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setSeason("autumn")}
-              aria-pressed={season === "autumn"}
-              className="flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-medium transition-all"
-              style={{
-                backgroundColor:
-                  season === "autumn" ? "var(--accent)" : "transparent",
-                color:
-                  season === "autumn"
-                    ? "var(--accent-contrast)"
-                    : "var(--text-muted)",
-              }}
-            >
-              <Leaf className="h-3.5 w-3.5" />
-              <span>Autumn</span>
-            </button>
+            {SEASON_OPTIONS.map((option) => {
+              const Icon = option.icon;
+              const isActive = season === option.id;
+              return (
+                <button
+                  key={option.id}
+                  type="button"
+                  title={option.title}
+                  onClick={() => setSeason(option.id)}
+                  aria-pressed={isActive}
+                  className="flex items-center gap-1 rounded-lg px-2 py-1 text-xs font-medium transition-all duration-200"
+                  style={{
+                    backgroundColor: isActive ? "var(--accent)" : "transparent",
+                    color: isActive
+                      ? "var(--accent-contrast)"
+                      : "var(--text-muted)",
+                  }}
+                >
+                  <Icon className="h-3.5 w-3.5 shrink-0" />
+                  <span className={isActive ? "inline" : "hidden sm:inline"}>
+                    {option.label}
+                  </span>
+                </button>
+              );
+            })}
           </div>
 
           <button

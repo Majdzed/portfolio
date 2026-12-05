@@ -8,14 +8,26 @@ import {
   Briefcase,
   Code2,
   Cpu,
+  Flower2,
   GraduationCap,
   Leaf,
   MapPin,
   Snowflake,
   Sparkles,
+  Sun,
 } from "lucide-react";
-import { useSeason } from "@/context/SeasonContext";
+import { useSeason, type Season } from "@/context/SeasonContext";
 import ResumeDropdown from "@/components/ResumeDropdown";
+
+const SEASON_ICONS: Record<
+  Season,
+  React.ComponentType<{ className?: string }>
+> = {
+  winter: Snowflake,
+  spring: Flower2,
+  summer: Sun,
+  fall: Leaf,
+};
 
 const QUICK_STATS = [
   {
@@ -41,8 +53,8 @@ const QUICK_STATS = [
 ] as const;
 
 export default function HeroIntro() {
-  const { season, meta, toggleSeason } = useSeason();
-  const SeasonIcon = season === "winter" ? Snowflake : Leaf;
+  const { season, meta, cycleSeason } = useSeason();
+  const SeasonIcon = SEASON_ICONS[season];
 
   return (
     <section className="relative z-10 mx-auto flex w-full max-w-6xl flex-1 items-center px-4 py-4 sm:px-6 lg:px-8">
@@ -52,8 +64,8 @@ export default function HeroIntro() {
           {/* Seasonal Badge */}
           <button
             type="button"
-            onClick={toggleSeason}
-            title="Click to preview the other seasonal theme"
+            onClick={cycleSeason}
+            title="Click to cycle through seasons"
             className="inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-medium transition-transform hover:scale-[1.02]"
             style={{
               backgroundColor: "var(--accent-soft)",

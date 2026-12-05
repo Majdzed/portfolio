@@ -41,39 +41,171 @@ const SEASON_PARTICLE_OPTIONS: Record<Season, ISourceOptions> = {
       move: {
         direction: "bottom",
         enable: true,
-        outModes: {
-          default: "out",
-        },
+        outModes: { default: "out" },
         random: true,
         speed: { min: 0.8, max: 2.2 },
         straight: false,
       },
       number: {
-        density: {
-          enable: true,
-          width: 1200,
-          height: 800,
-        },
+        density: { enable: true, width: 1200, height: 800 },
         value: 100,
       },
       opacity: {
         value: { min: 0.18, max: 0.75 },
+        animation: { enable: true, speed: 0.6, sync: false },
+      },
+      shape: { type: "circle" },
+      size: { value: { min: 1.5, max: 4.2 } },
+    },
+  },
+
+  spring: {
+    fullScreen: { enable: false },
+    background: { color: { value: "transparent" } },
+    fpsLimit: 60,
+    detectRetina: true,
+    interactivity: {
+      detectsOn: "window",
+      events: {
+        onHover: {
+          enable: true,
+          mode: "repulse",
+        },
+        resize: { enable: true },
+      },
+      modes: {
+        repulse: {
+          distance: 95,
+          duration: 0.45,
+          speed: 0.5,
+        },
+      },
+    },
+    particles: {
+      move: {
+        direction: "bottom-left",
+        enable: true,
+        outModes: { default: "out" },
+        random: true,
+        speed: { min: 0.9, max: 2.1 },
+        straight: false,
+      },
+      number: {
+        density: { enable: true, width: 1200, height: 800 },
+        value: 44,
+      },
+      opacity: {
+        value: { min: 0.45, max: 0.85 },
+      },
+      rotate: {
+        value: { min: 0, max: 360 },
+        direction: "random",
+        animation: { enable: true, speed: 3.5, sync: false },
+      },
+      shape: {
+        type: "image",
+        options: {
+          image: [
+            {
+              src: "/particles/sakura-petal-1.svg",
+              width: 64,
+              height: 64,
+              replaceColor: false,
+            },
+            {
+              src: "/particles/sakura-petal-2.svg",
+              width: 64,
+              height: 64,
+              replaceColor: false,
+            },
+            {
+              src: "/particles/sakura-blossom.svg",
+              width: 64,
+              height: 64,
+              replaceColor: false,
+            },
+          ],
+        },
+      },
+      size: { value: { min: 7, max: 14 } },
+    },
+  },
+
+  summer: {
+    fullScreen: { enable: false },
+    background: { color: { value: "transparent" } },
+    fpsLimit: 60,
+    detectRetina: true,
+    interactivity: {
+      detectsOn: "window",
+      events: {
+        onHover: {
+          enable: true,
+          mode: "bubble",
+        },
+        resize: { enable: true },
+      },
+      modes: {
+        bubble: {
+          distance: 130,
+          duration: 1.2,
+          opacity: 0.95,
+          size: 7,
+        },
+      },
+    },
+    particles: {
+      move: {
+        direction: "top",
+        enable: true,
+        outModes: { default: "out" },
+        random: true,
+        speed: { min: 0.35, max: 1.05 },
+        straight: false,
+      },
+      number: {
+        density: { enable: true, width: 1200, height: 800 },
+        value: 56,
+      },
+      opacity: {
+        value: { min: 0.15, max: 0.95 },
         animation: {
           enable: true,
-          speed: 0.6,
+          speed: 1.4,
           sync: false,
         },
       },
       shape: {
-        type: "circle",
+        type: "image",
+        options: {
+          image: [
+            {
+              src: "/particles/firefly-gold.svg",
+              width: 64,
+              height: 64,
+              replaceColor: false,
+            },
+            {
+              src: "/particles/firefly-mint.svg",
+              width: 64,
+              height: 64,
+              replaceColor: false,
+            },
+          ],
+        },
       },
       size: {
-        value: { min: 1.5, max: 4.2 },
+        value: { min: 6, max: 13 },
+        animation: {
+          enable: true,
+          speed: 1.8,
+          sync: false,
+        },
       },
     },
   },
 
-  autumn: {
+  fall: {
     fullScreen: { enable: false },
     background: { color: { value: "transparent" } },
     fpsLimit: 60,
@@ -99,19 +231,13 @@ const SEASON_PARTICLE_OPTIONS: Record<Season, ISourceOptions> = {
       move: {
         direction: "bottom-right",
         enable: true,
-        outModes: {
-          default: "out",
-        },
+        outModes: { default: "out" },
         random: true,
         speed: { min: 1.1, max: 2.5 },
         straight: false,
       },
       number: {
-        density: {
-          enable: true,
-          width: 1200,
-          height: 800,
-        },
+        density: { enable: true, width: 1200, height: 800 },
         value: 38,
       },
       opacity: {
@@ -120,11 +246,7 @@ const SEASON_PARTICLE_OPTIONS: Record<Season, ISourceOptions> = {
       rotate: {
         value: { min: 0, max: 360 },
         direction: "random",
-        animation: {
-          enable: true,
-          speed: 4,
-          sync: false,
-        },
+        animation: { enable: true, speed: 4, sync: false },
       },
       shape: {
         type: "image",
@@ -157,9 +279,7 @@ const SEASON_PARTICLE_OPTIONS: Record<Season, ISourceOptions> = {
           ],
         },
       },
-      size: {
-        value: { min: 9, max: 16 },
-      },
+      size: { value: { min: 9, max: 16 } },
     },
   },
 };

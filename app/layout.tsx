@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { SeasonProvider } from "@/context/SeasonContext";
+import SeasonalBackdropArt from "@/components/SeasonalBackdropArt";
 import SeasonalParticles from "@/components/SeasonalParticles";
 import Navbar from "@/components/Navbar";
 
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="seasonal-backdrop relative isolate flex min-h-dvh flex-col md:h-dvh md:overflow-hidden">
         <SeasonProvider>
+          <SeasonalBackdropArt />
           <SeasonalParticles />
           <Navbar />
           <main

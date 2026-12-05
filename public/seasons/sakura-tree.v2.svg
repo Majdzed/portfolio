@@ -1,0 +1,512 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" fill="none">
+  <defs>
+    <radialGradient id="canopyGlow" cx="54%" cy="36%" r="48%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.16"/>
+      <stop offset="68%" stop-color="#be185d" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#100813" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Shadow blossom cluster backing -->
+    <g id="flower-shadow" opacity="0.88">
+      <path fill="#9d174d" stroke="#500724" stroke-width="1.4" d="M0-15 C5-8 6-2 0 2 C-6-2 -5-8 0-15Z"/>
+      <path fill="#be185d" stroke="#500724" stroke-width="1.4" d="M14-5 C8 2 3 3 0 0 C3-5 8-6 14-5Z"/>
+      <path fill="#9d174d" stroke="#500724" stroke-width="1.4" d="M9 12 C3 9 0 5 0 0 C5 1 8 6 9 12Z"/>
+      <path fill="#be185d" stroke="#500724" stroke-width="1.4" d="M-9 12 C-8 6 -5 1 0 0 C0 5 -3 9 -9 12Z"/>
+      <path fill="#9d174d" stroke="#500724" stroke-width="1.4" d="M-14-5 C-8-6 -3-5 0 0 C-3 3 -8 2 -14-5Z"/>
+    </g>
+
+    <!-- Comic 5-petal sakura (deep rose) -->
+    <g id="flower-deep">
+      <path fill="#ec4899" stroke="#831843" stroke-width="1.2" d="M0-13 C4-7 5-2 0 1 C-5-2 -4-7 0-13Z"/>
+      <path fill="#f472b6" stroke="#831843" stroke-width="1.2" d="M12.5-4 C7 1.5 3 2.5 0 0 C3-4 7.5-5 12.5-4Z"/>
+      <path fill="#ec4899" stroke="#831843" stroke-width="1.2" d="M7.8 10.5 C2.5 7.5 0 4 0 0 C4 1 7 5 7.8 10.5Z"/>
+      <path fill="#f472b6" stroke="#831843" stroke-width="1.2" d="M-7.8 10.5 C-7 5 -4 1 0 0 C0 4 -2.5 7.5 -7.8 10.5Z"/>
+      <path fill="#ec4899" stroke="#831843" stroke-width="1.2" d="M-12.5-4 C-7.5-5 -3-4 0 0 C-3 2.5 -7 1.5 -12.5-4Z"/>
+      <circle cx="0" cy="0" r="2.6" fill="#9d174d"/>
+      <circle cx="0" cy="0" r="1.1" fill="#fde047"/>
+    </g>
+
+    <!-- Comic 5-petal sakura (mid pink) -->
+    <g id="flower-mid">
+      <path fill="#f472b6" stroke="#831843" stroke-width="1.2" d="M0-13 C4-7 5-2 0 1 C-5-2 -4-7 0-13Z"/>
+      <path fill="#f9a8d4" stroke="#831843" stroke-width="1.2" d="M12.5-4 C7 1.5 3 2.5 0 0 C3-4 7.5-5 12.5-4Z"/>
+      <path fill="#f472b6" stroke="#831843" stroke-width="1.2" d="M7.8 10.5 C2.5 7.5 0 4 0 0 C4 1 7 5 7.8 10.5Z"/>
+      <path fill="#f9a8d4" stroke="#831843" stroke-width="1.2" d="M-7.8 10.5 C-7 5 -4 1 0 0 C0 4 -2.5 7.5 -7.8 10.5Z"/>
+      <path fill="#f472b6" stroke="#831843" stroke-width="1.2" d="M-12.5-4 C-7.5-5 -3-4 0 0 C-3 2.5 -7 1.5 -12.5-4Z"/>
+      <circle cx="0" cy="0" r="2.6" fill="#be185d"/>
+      <circle cx="0" cy="0" r="1.1" fill="#fef08a"/>
+    </g>
+
+    <!-- Comic 5-petal sakura (sunlit pastel pink) -->
+    <g id="flower-light">
+      <path fill="#fbcfe8" stroke="#9d174d" stroke-width="1.15" d="M0-13 C4-7 5-2 0 1 C-5-2 -4-7 0-13Z"/>
+      <path fill="#f9a8d4" stroke="#9d174d" stroke-width="1.15" d="M12.5-4 C7 1.5 3 2.5 0 0 C3-4 7.5-5 12.5-4Z"/>
+      <path fill="#fbcfe8" stroke="#9d174d" stroke-width="1.15" d="M7.8 10.5 C2.5 7.5 0 4 0 0 C4 1 7 5 7.8 10.5Z"/>
+      <path fill="#fdf2f8" stroke="#9d174d" stroke-width="1.15" d="M-7.8 10.5 C-7 5 -4 1 0 0 C0 4 -2.5 7.5 -7.8 10.5Z"/>
+      <path fill="#f9a8d4" stroke="#9d174d" stroke-width="1.15" d="M-12.5-4 C-7.5-5 -3-4 0 0 C-3 2.5 -7 1.5 -12.5-4Z"/>
+      <circle cx="0" cy="0" r="2.4" fill="#db2777"/>
+      <circle cx="0" cy="0" r="1" fill="#fef08a"/>
+    </g>
+
+    <!-- Small blossom bud + green-rose calyx -->
+    <g id="bud">
+      <path fill="#f9a8d4" stroke="#831843" stroke-width="1.1" d="M0-9 C5-5 6 2 0 6 C-6 2 -5-5 0-9Z"/>
+      <path fill="#be185d" d="M-3 4 L0 8 L3 4 Z"/>
+    </g>
+
+    <!-- Single drifting petal -->
+    <g id="petal">
+      <path fill="#fbcfe8" stroke="#9d174d" stroke-width="1" d="M0-9 C5-4 6 3 0 8 C-5 3 -4-4 0-9Z"/>
+    </g>
+  </defs>
+
+  <circle cx="480" cy="275" r="340" fill="url(#canopyGlow)"/>
+
+  <!-- 1. Back blossom depth layer (behind branches) -->
+  <g>
+    <use href="#flower-shadow" transform="translate(104.5 121.3) rotate(150) scale(0.96)"/>
+    <use href="#flower-shadow" transform="translate(102.0 121.1) rotate(99) scale(1.29)"/>
+    <use href="#flower-shadow" transform="translate(109.5 114.5) rotate(21) scale(0.98)"/>
+    <use href="#flower-shadow" transform="translate(142.0 193.0) rotate(313) scale(1.11)"/>
+    <use href="#flower-shadow" transform="translate(120.7 195.3) rotate(110) scale(1.17)"/>
+    <use href="#flower-shadow" transform="translate(139.3 187.5) rotate(315) scale(1.28)"/>
+    <use href="#flower-shadow" transform="translate(184.6 160.0) rotate(234) scale(0.96)"/>
+    <use href="#flower-shadow" transform="translate(177.3 162.8) rotate(24) scale(1.03)"/>
+    <use href="#flower-shadow" transform="translate(176.3 167.8) rotate(50) scale(1.05)"/>
+    <use href="#flower-shadow" transform="translate(117.8 300.5) rotate(176) scale(1.19)"/>
+    <use href="#flower-shadow" transform="translate(119.9 308.4) rotate(328) scale(0.96)"/>
+    <use href="#flower-shadow" transform="translate(108.6 297.6) rotate(153) scale(1.18)"/>
+    <use href="#flower-shadow" transform="translate(162.3 362.7) rotate(14) scale(1.14)"/>
+    <use href="#flower-shadow" transform="translate(154.0 356.5) rotate(228) scale(1.20)"/>
+    <use href="#flower-shadow" transform="translate(159.0 364.7) rotate(256) scale(0.98)"/>
+    <use href="#flower-shadow" transform="translate(218.5 320.5) rotate(338) scale(1.04)"/>
+    <use href="#flower-shadow" transform="translate(229.2 321.6) rotate(252) scale(1.29)"/>
+    <use href="#flower-shadow" transform="translate(214.1 309.4) rotate(38) scale(1.25)"/>
+    <use href="#flower-shadow" transform="translate(254.4 219.8) rotate(57) scale(1.26)"/>
+    <use href="#flower-shadow" transform="translate(250.1 201.2) rotate(15) scale(1.25)"/>
+    <use href="#flower-shadow" transform="translate(255.1 202.4) rotate(259) scale(1.06)"/>
+    <use href="#flower-shadow" transform="translate(189.8 92.6) rotate(111) scale(0.99)"/>
+    <use href="#flower-shadow" transform="translate(203.6 76.1) rotate(330) scale(1.22)"/>
+    <use href="#flower-shadow" transform="translate(194.1 86.6) rotate(335) scale(1.14)"/>
+    <use href="#flower-shadow" transform="translate(280.0 117.9) rotate(326) scale(1.13)"/>
+    <use href="#flower-shadow" transform="translate(268.3 101.8) rotate(198) scale(1.28)"/>
+    <use href="#flower-shadow" transform="translate(282.3 106.8) rotate(183) scale(1.23)"/>
+    <use href="#flower-shadow" transform="translate(319.1 56.4) rotate(310) scale(1.23)"/>
+    <use href="#flower-shadow" transform="translate(323.9 67.7) rotate(207) scale(1.22)"/>
+    <use href="#flower-shadow" transform="translate(326.8 69.9) rotate(133) scale(1.01)"/>
+    <use href="#flower-shadow" transform="translate(350.6 175.6) rotate(230) scale(1.24)"/>
+    <use href="#flower-shadow" transform="translate(349.7 168.9) rotate(169) scale(1.14)"/>
+    <use href="#flower-shadow" transform="translate(347.1 163.8) rotate(321) scale(1.17)"/>
+    <use href="#flower-shadow" transform="translate(408.0 103.8) rotate(300) scale(0.96)"/>
+    <use href="#flower-shadow" transform="translate(403.6 103.8) rotate(178) scale(1.16)"/>
+    <use href="#flower-shadow" transform="translate(405.0 104.0) rotate(33) scale(1.02)"/>
+    <use href="#flower-shadow" transform="translate(392.7 111.0) rotate(56) scale(0.95)"/>
+    <use href="#flower-shadow" transform="translate(483.1 74.9) rotate(310) scale(1.08)"/>
+    <use href="#flower-shadow" transform="translate(479.1 72.3) rotate(25) scale(1.21)"/>
+    <use href="#flower-shadow" transform="translate(478.0 67.0) rotate(21) scale(1.21)"/>
+    <use href="#flower-shadow" transform="translate(562.5 49.1) rotate(46) scale(1.06)"/>
+    <use href="#flower-shadow" transform="translate(566.6 51.1) rotate(193) scale(1.16)"/>
+    <use href="#flower-shadow" transform="translate(561.8 55.7) rotate(170) scale(1.26)"/>
+    <use href="#flower-shadow" transform="translate(467.6 161.2) rotate(9) scale(1.22)"/>
+    <use href="#flower-shadow" transform="translate(466.3 162.8) rotate(122) scale(1.10)"/>
+    <use href="#flower-shadow" transform="translate(468.2 172.0) rotate(147) scale(1.23)"/>
+    <use href="#flower-shadow" transform="translate(592.2 134.6) rotate(84) scale(1.21)"/>
+    <use href="#flower-shadow" transform="translate(592.8 119.0) rotate(99) scale(1.15)"/>
+    <use href="#flower-shadow" transform="translate(601.9 119.0) rotate(146) scale(1.24)"/>
+    <use href="#flower-shadow" transform="translate(602.0 122.9) rotate(296) scale(1.21)"/>
+    <use href="#flower-shadow" transform="translate(670.4 158.8) rotate(227) scale(0.98)"/>
+    <use href="#flower-shadow" transform="translate(676.3 153.4) rotate(12) scale(1.04)"/>
+    <use href="#flower-shadow" transform="translate(685.5 155.2) rotate(120) scale(1.18)"/>
+    <use href="#flower-shadow" transform="translate(745.0 148.1) rotate(77) scale(0.95)"/>
+    <use href="#flower-shadow" transform="translate(750.2 152.2) rotate(355) scale(1.25)"/>
+    <use href="#flower-shadow" transform="translate(743.5 138.8) rotate(281) scale(1.16)"/>
+    <use href="#flower-shadow" transform="translate(706.9 217.8) rotate(304) scale(1.19)"/>
+    <use href="#flower-shadow" transform="translate(699.5 214.6) rotate(156) scale(0.95)"/>
+    <use href="#flower-shadow" transform="translate(703.8 207.8) rotate(356) scale(1.05)"/>
+    <use href="#flower-shadow" transform="translate(785.2 242.8) rotate(203) scale(1.09)"/>
+    <use href="#flower-shadow" transform="translate(782.4 260.2) rotate(243) scale(1.15)"/>
+    <use href="#flower-shadow" transform="translate(787.4 259.5) rotate(19) scale(0.97)"/>
+    <use href="#flower-shadow" transform="translate(857.3 225.1) rotate(2) scale(1.26)"/>
+    <use href="#flower-shadow" transform="translate(855.6 224.6) rotate(113) scale(1.06)"/>
+    <use href="#flower-shadow" transform="translate(861.7 227.5) rotate(323) scale(1.19)"/>
+    <use href="#flower-shadow" transform="translate(844.8 315.9) rotate(247) scale(1.11)"/>
+    <use href="#flower-shadow" transform="translate(838.3 309.5) rotate(140) scale(1.11)"/>
+    <use href="#flower-shadow" transform="translate(841.9 306.0) rotate(52) scale(0.95)"/>
+    <use href="#flower-shadow" transform="translate(840.2 401.3) rotate(82) scale(1.08)"/>
+    <use href="#flower-shadow" transform="translate(831.7 398.9) rotate(104) scale(1.15)"/>
+    <use href="#flower-shadow" transform="translate(839.8 401.5) rotate(287) scale(1.07)"/>
+    <use href="#flower-shadow" transform="translate(751.8 323.4) rotate(246) scale(1.03)"/>
+    <use href="#flower-shadow" transform="translate(752.5 324.3) rotate(123) scale(1.26)"/>
+    <use href="#flower-shadow" transform="translate(750.0 327.2) rotate(173) scale(1.21)"/>
+    <use href="#flower-shadow" transform="translate(328.6 346.8) rotate(181) scale(1.04)"/>
+    <use href="#flower-shadow" transform="translate(333.6 349.8) rotate(135) scale(1.25)"/>
+    <use href="#flower-shadow" transform="translate(325.0 348.8) rotate(66) scale(1.12)"/>
+    <use href="#flower-shadow" transform="translate(528.0 443.6) rotate(308) scale(1.16)"/>
+    <use href="#flower-shadow" transform="translate(535.0 440.6) rotate(253) scale(1.14)"/>
+    <use href="#flower-shadow" transform="translate(530.8 446.3) rotate(284) scale(1.27)"/>
+    <use href="#flower-shadow" transform="translate(582.3 428.3) rotate(102) scale(1.15)"/>
+    <use href="#flower-shadow" transform="translate(583.7 424.4) rotate(105) scale(1.28)"/>
+    <use href="#flower-shadow" transform="translate(585.1 418.5) rotate(300) scale(0.99)"/>
+  </g>
+
+  <!-- 2. Detailed comic-ink brown trunk, boughs, and fine twigs -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Dark comic ink outline -->
+    <path d="M742 760 C724 678 698 605 680 526 C662 448 622 392 552 346 C476 296 392 276 302 260 C235 248 182 225 130 192" stroke="#221008" stroke-width="62.0"/>
+    <path d="M710 758 C686 728 646 718 605 732" stroke="#221008" stroke-width="40.0"/>
+    <path d="M766 758 C796 726 830 722 866 738" stroke="#221008" stroke-width="38.0"/>
+    <path d="M742 758 C746 726 756 704 770 688" stroke="#221008" stroke-width="28.0"/>
+    <path d="M676 520 C705 446 742 385 796 322 C824 288 852 264 880 245" stroke="#221008" stroke-width="38.0"/>
+    <path d="M582 365 C556 296 522 238 470 176 C440 140 412 112 382 86" stroke="#221008" stroke-width="36.0"/>
+    <path d="M445 304 C408 242 372 190 326 142" stroke="#221008" stroke-width="28.0"/>
+    <path d="M332 266 C278 296 226 318 164 328" stroke="#221008" stroke-width="26.0"/>
+    <path d="M624 398 C668 355 724 328 784 316" stroke="#221008" stroke-width="28.0"/>
+    <path d="M512 248 C552 204 598 175 654 156" stroke="#221008" stroke-width="26.0"/>
+    <path d="M302 260 C272 216 244 182 212 152" stroke="#221008" stroke-width="14.5"/>
+    <path d="M232 238 C206 202 184 176 156 156" stroke="#221008" stroke-width="12.5"/>
+    <path d="M182 220 C150 218 122 212 94 198" stroke="#221008" stroke-width="11.5"/>
+    <path d="M264 294 C228 332 192 356 150 374" stroke="#221008" stroke-width="12.5"/>
+    <path d="M212 316 C176 314 142 308 112 296" stroke="#221008" stroke-width="11.0"/>
+    <path d="M364 184 C332 146 298 120 260 102" stroke="#221008" stroke-width="13.5"/>
+    <path d="M388 214 C416 178 446 154 480 140" stroke="#221008" stroke-width="12.5"/>
+    <path d="M472 178 C438 148 408 124 374 114" stroke="#221008" stroke-width="12.5"/>
+    <path d="M456 158 C462 118 476 88 498 64" stroke="#221008" stroke-width="12.5"/>
+    <path d="M498 208 C528 168 564 138 606 116" stroke="#221008" stroke-width="13.5"/>
+    <path d="M556 198 C578 160 606 132 642 108" stroke="#221008" stroke-width="12.0"/>
+    <path d="M585 182 C624 184 662 192 698 208" stroke="#221008" stroke-width="11.5"/>
+    <path d="M686 350 C712 306 742 272 782 246" stroke="#221008" stroke-width="13.5"/>
+    <path d="M742 328 C772 342 806 358 842 378" stroke="#221008" stroke-width="12.5"/>
+    <path d="M774 348 C796 312 824 282 856 262" stroke="#221008" stroke-width="11.5"/>
+    <path d="M748 402 C784 396 818 398 852 408" stroke="#221008" stroke-width="11.5"/>
+    <path d="M554 348 C538 308 518 280 492 260" stroke="#221008" stroke-width="12.5"/>
+    <path d="M604 384 C584 414 560 436 530 452" stroke="#221008" stroke-width="12.0"/>
+    <path d="M660 448 C630 434 598 428 566 432" stroke="#221008" stroke-width="11.5"/>
+    <path d="M418 286 C390 318 358 342 322 358" stroke="#221008" stroke-width="12.0"/>
+    <path d="M156 156 C138 136 120 122 98 114" stroke="#221008" stroke-width="9.5"/>
+    <path d="M260 102 C236 86 210 78 184 78" stroke="#221008" stroke-width="9.5"/>
+    <path d="M382 86 C356 66 326 56 296 54" stroke="#221008" stroke-width="10.0"/>
+    <path d="M498 64 C520 46 548 38 578 38" stroke="#221008" stroke-width="9.5"/>
+    <path d="M654 156 C684 140 718 134 752 138" stroke="#221008" stroke-width="10.0"/>
+    <path d="M880 245 C890 232 894 218 892 202" stroke="#221008" stroke-width="9.5"/>
+
+    <!-- Rich warm brown base wood -->
+    <path d="M742 760 C724 678 698 605 680 526 C662 448 622 392 552 346 C476 296 392 276 302 260 C235 248 182 225 130 192" stroke="#7a492c" stroke-width="52.0"/>
+    <path d="M710 758 C686 728 646 718 605 732" stroke="#7a492c" stroke-width="30.0"/>
+    <path d="M766 758 C796 726 830 722 866 738" stroke="#7a492c" stroke-width="28.0"/>
+    <path d="M742 758 C746 726 756 704 770 688" stroke="#7a492c" stroke-width="18.0"/>
+    <path d="M676 520 C705 446 742 385 796 322 C824 288 852 264 880 245" stroke="#7a492c" stroke-width="28.0"/>
+    <path d="M582 365 C556 296 522 238 470 176 C440 140 412 112 382 86" stroke="#7a492c" stroke-width="26.0"/>
+    <path d="M445 304 C408 242 372 190 326 142" stroke="#7a492c" stroke-width="18.0"/>
+    <path d="M332 266 C278 296 226 318 164 328" stroke="#7a492c" stroke-width="16.0"/>
+    <path d="M624 398 C668 355 724 328 784 316" stroke="#7a492c" stroke-width="18.0"/>
+    <path d="M512 248 C552 204 598 175 654 156" stroke="#7a492c" stroke-width="16.0"/>
+    <path d="M302 260 C272 216 244 182 212 152" stroke="#7a492c" stroke-width="10.0"/>
+    <path d="M232 238 C206 202 184 176 156 156" stroke="#7a492c" stroke-width="8.0"/>
+    <path d="M182 220 C150 218 122 212 94 198" stroke="#7a492c" stroke-width="7.0"/>
+    <path d="M264 294 C228 332 192 356 150 374" stroke="#7a492c" stroke-width="8.0"/>
+    <path d="M212 316 C176 314 142 308 112 296" stroke="#7a492c" stroke-width="6.5"/>
+    <path d="M364 184 C332 146 298 120 260 102" stroke="#7a492c" stroke-width="9.0"/>
+    <path d="M388 214 C416 178 446 154 480 140" stroke="#7a492c" stroke-width="8.0"/>
+    <path d="M472 178 C438 148 408 124 374 114" stroke="#7a492c" stroke-width="8.0"/>
+    <path d="M456 158 C462 118 476 88 498 64" stroke="#7a492c" stroke-width="8.0"/>
+    <path d="M498 208 C528 168 564 138 606 116" stroke="#7a492c" stroke-width="9.0"/>
+    <path d="M556 198 C578 160 606 132 642 108" stroke="#7a492c" stroke-width="7.5"/>
+    <path d="M585 182 C624 184 662 192 698 208" stroke="#7a492c" stroke-width="7.0"/>
+    <path d="M686 350 C712 306 742 272 782 246" stroke="#7a492c" stroke-width="9.0"/>
+    <path d="M742 328 C772 342 806 358 842 378" stroke="#7a492c" stroke-width="8.0"/>
+    <path d="M774 348 C796 312 824 282 856 262" stroke="#7a492c" stroke-width="7.0"/>
+    <path d="M748 402 C784 396 818 398 852 408" stroke="#7a492c" stroke-width="7.0"/>
+    <path d="M554 348 C538 308 518 280 492 260" stroke="#7a492c" stroke-width="8.0"/>
+    <path d="M604 384 C584 414 560 436 530 452" stroke="#7a492c" stroke-width="7.5"/>
+    <path d="M660 448 C630 434 598 428 566 432" stroke="#7a492c" stroke-width="7.0"/>
+    <path d="M418 286 C390 318 358 342 322 358" stroke="#7a492c" stroke-width="7.5"/>
+    <path d="M156 156 C138 136 120 122 98 114" stroke="#7a492c" stroke-width="5.0"/>
+    <path d="M260 102 C236 86 210 78 184 78" stroke="#7a492c" stroke-width="5.0"/>
+    <path d="M382 86 C356 66 326 56 296 54" stroke="#7a492c" stroke-width="5.5"/>
+    <path d="M498 64 C520 46 548 38 578 38" stroke="#7a492c" stroke-width="5.0"/>
+    <path d="M654 156 C684 140 718 134 752 138" stroke="#7a492c" stroke-width="5.5"/>
+    <path d="M880 245 C890 232 894 218 892 202" stroke="#7a492c" stroke-width="5.0"/>
+
+    <!-- Deep bark shadow along lower-right curves -->
+    <path d="M754 754 C735 674 709 602 691 524 C674 452 636 398 566 352 C492 304 408 282 318 265"
+          stroke="#4b2a17" stroke-width="14" opacity="0.85"/>
+    <path d="M686 522 C718 450 754 390 808 326" stroke="#4b2a17" stroke-width="7" opacity="0.85"/>
+
+    <!-- Warm sunlit bark highlights & comic grain lines -->
+    <path d="M726 742 C708 666 686 598 668 522 C652 454 612 398 544 352 C470 302 388 282 304 265"
+          stroke="#a86d48" stroke-width="7" opacity="0.72"/>
+    <path d="M575 360 C550 294 516 238 466 178" stroke="#a86d48" stroke-width="4.5" opacity="0.72"/>
+    <path d="M710 692 C700 656 692 622 686 592 M734 636 C724 602 716 570 710 542 M646 472 C632 444 612 418 588 398 M512 320 C486 306 460 296 432 290"
+          stroke="#32180c" stroke-width="3" opacity="0.8"/>
+    <!-- Trunk knot detail -->
+    <ellipse cx="704" cy="576" rx="6" ry="11" transform="rotate(-12 704 576)" fill="#4b2a17" stroke="#221008" stroke-width="2.5"/>
+  </g>
+
+  <!-- 3. Mid-crown separated flower clusters -->
+  <g>
+    <use href="#bud" transform="translate(121.0 116.3) rotate(338) scale(0.99)"/>
+    <use href="#flower-light" transform="translate(105.9 122.6) rotate(220) scale(0.94)"/>
+    <use href="#flower-deep" transform="translate(110.2 143.5) rotate(224) scale(0.72)"/>
+    <use href="#bud" transform="translate(89.1 139.2) rotate(359) scale(0.92)"/>
+    <use href="#flower-light" transform="translate(84.1 127.5) rotate(56) scale(0.79)"/>
+    <use href="#flower-mid" transform="translate(94.0 116.1) rotate(253) scale(1.00)"/>
+    <use href="#flower-mid" transform="translate(97.5 108.6) rotate(53) scale(0.96)"/>
+    <use href="#flower-mid" transform="translate(104.0 108.9) rotate(267) scale(0.98)"/>
+    <use href="#flower-light" transform="translate(121.3 108.1) rotate(222) scale(0.81)"/>
+    <use href="#flower-mid" transform="translate(148.7 194.1) rotate(115) scale(1.01)"/>
+    <use href="#flower-mid" transform="translate(161.5 204.3) rotate(19) scale(0.98)"/>
+    <use href="#flower-light" transform="translate(151.2 214.3) rotate(311) scale(1.00)"/>
+    <use href="#flower-mid" transform="translate(130.0 199.2) rotate(102) scale(0.97)"/>
+    <use href="#bud" transform="translate(122.6 200.9) rotate(354) scale(0.88)"/>
+    <use href="#flower-mid" transform="translate(131.6 194.2) rotate(51) scale(1.00)"/>
+    <use href="#flower-light" transform="translate(112.6 182.0) rotate(51) scale(1.06)"/>
+    <use href="#flower-light" transform="translate(109.6 174.5) rotate(218) scale(0.78)"/>
+    <use href="#flower-deep" transform="translate(130.4 188.1) rotate(277) scale(0.74)"/>
+    <use href="#flower-mid" transform="translate(140.2 161.5) rotate(273) scale(0.71)"/>
+    <use href="#flower-light" transform="translate(147.6 176.6) rotate(104) scale(0.94)"/>
+    <use href="#flower-mid" transform="translate(197.5 158.3) rotate(130) scale(1.12)"/>
+    <use href="#flower-mid" transform="translate(195.5 175.2) rotate(190) scale(1.05)"/>
+    <use href="#flower-light" transform="translate(186.6 162.9) rotate(142) scale(0.68)"/>
+    <use href="#bud" transform="translate(171.1 184.3) rotate(226) scale(0.93)"/>
+    <use href="#flower-light" transform="translate(166.3 171.8) rotate(155) scale(0.79)"/>
+    <use href="#flower-deep" transform="translate(172.5 158.7) rotate(19) scale(0.96)"/>
+    <use href="#flower-mid" transform="translate(174.6 146.9) rotate(125) scale(0.76)"/>
+    <use href="#bud" transform="translate(183.4 154.8) rotate(333) scale(1.06)"/>
+    <use href="#flower-light" transform="translate(191.4 133.7) rotate(235) scale(0.86)"/>
+    <use href="#flower-mid" transform="translate(188.4 158.9) rotate(74) scale(0.87)"/>
+    <use href="#flower-mid" transform="translate(123.8 295.9) rotate(288) scale(1.08)"/>
+    <use href="#flower-mid" transform="translate(127.8 320.7) rotate(38) scale(0.72)"/>
+    <use href="#flower-light" transform="translate(113.1 314.1) rotate(46) scale(0.76)"/>
+    <use href="#flower-light" transform="translate(104.6 309.4) rotate(147) scale(0.77)"/>
+    <use href="#flower-mid" transform="translate(99.6 298.3) rotate(261) scale(1.00)"/>
+    <use href="#flower-deep" transform="translate(108.6 288.6) rotate(294) scale(0.96)"/>
+    <use href="#flower-mid" transform="translate(117.1 285.9) rotate(235) scale(0.81)"/>
+    <use href="#flower-light" transform="translate(133.2 279.8) rotate(352) scale(0.80)"/>
+    <use href="#flower-mid" transform="translate(171.9 366.2) rotate(170) scale(1.03)"/>
+    <use href="#flower-light" transform="translate(165.5 368.6) rotate(353) scale(0.72)"/>
+    <use href="#flower-mid" transform="translate(161.6 371.8) rotate(48) scale(0.98)"/>
+    <use href="#flower-mid" transform="translate(153.6 378.3) rotate(87) scale(0.63)"/>
+    <use href="#flower-mid" transform="translate(136.4 372.0) rotate(0) scale(0.78)"/>
+    <use href="#flower-light" transform="translate(150.2 359.6) rotate(316) scale(0.99)"/>
+    <use href="#flower-mid" transform="translate(152.8 346.4) rotate(50) scale(0.86)"/>
+    <use href="#flower-mid" transform="translate(167.1 336.0) rotate(153) scale(0.95)"/>
+    <use href="#flower-mid" transform="translate(167.1 358.0) rotate(17) scale(0.67)"/>
+    <use href="#flower-mid" transform="translate(227.6 315.8) rotate(140) scale(0.94)"/>
+    <use href="#flower-mid" transform="translate(238.7 322.8) rotate(357) scale(0.69)"/>
+    <use href="#flower-mid" transform="translate(225.6 334.6) rotate(249) scale(1.05)"/>
+    <use href="#flower-mid" transform="translate(210.3 333.3) rotate(259) scale(0.83)"/>
+    <use href="#flower-mid" transform="translate(208.2 310.5) rotate(144) scale(0.69)"/>
+    <use href="#bud" transform="translate(218.0 306.7) rotate(9) scale(0.84)"/>
+    <use href="#flower-mid" transform="translate(219.2 298.0) rotate(315) scale(0.72)"/>
+    <use href="#flower-deep" transform="translate(224.0 311.5) rotate(115) scale(0.99)"/>
+    <use href="#bud" transform="translate(271.8 204.6) rotate(190) scale(0.64)"/>
+    <use href="#flower-light" transform="translate(260.6 217.0) rotate(318) scale(0.91)"/>
+    <use href="#flower-mid" transform="translate(256.2 212.7) rotate(277) scale(1.00)"/>
+    <use href="#flower-mid" transform="translate(246.4 233.2) rotate(136) scale(0.72)"/>
+    <use href="#flower-deep" transform="translate(245.4 210.4) rotate(239) scale(0.64)"/>
+    <use href="#flower-mid" transform="translate(237.9 203.6) rotate(17) scale(0.84)"/>
+    <use href="#flower-light" transform="translate(249.4 192.6) rotate(13) scale(0.64)"/>
+    <use href="#flower-light" transform="translate(264.6 194.7) rotate(65) scale(0.96)"/>
+    <use href="#flower-light" transform="translate(271.2 202.0) rotate(2) scale(0.74)"/>
+    <use href="#flower-deep" transform="translate(210.1 81.9) rotate(336) scale(0.64)"/>
+    <use href="#flower-light" transform="translate(217.3 94.7) rotate(16) scale(0.95)"/>
+    <use href="#flower-light" transform="translate(203.3 103.1) rotate(104) scale(0.91)"/>
+    <use href="#flower-deep" transform="translate(189.7 102.6) rotate(202) scale(0.62)"/>
+    <use href="#bud" transform="translate(168.7 96.5) rotate(84) scale(0.89)"/>
+    <use href="#flower-light" transform="translate(168.7 88.1) rotate(91) scale(0.86)"/>
+    <use href="#flower-mid" transform="translate(185.7 74.2) rotate(310) scale(0.66)"/>
+    <use href="#flower-mid" transform="translate(192.9 80.8) rotate(101) scale(1.06)"/>
+    <use href="#flower-mid" transform="translate(197.5 81.6) rotate(133) scale(0.73)"/>
+    <use href="#flower-mid" transform="translate(203.6 80.3) rotate(332) scale(1.00)"/>
+    <use href="#flower-deep" transform="translate(288.6 106.8) rotate(260) scale(0.69)"/>
+    <use href="#flower-light" transform="translate(299.7 131.2) rotate(119) scale(0.81)"/>
+    <use href="#flower-mid" transform="translate(291.3 134.4) rotate(79) scale(0.90)"/>
+    <use href="#flower-mid" transform="translate(266.7 139.9) rotate(103) scale(0.79)"/>
+    <use href="#flower-mid" transform="translate(249.4 129.6) rotate(183) scale(0.94)"/>
+    <use href="#flower-mid" transform="translate(261.0 112.6) rotate(56) scale(1.09)"/>
+    <use href="#flower-mid" transform="translate(245.6 112.0) rotate(173) scale(0.64)"/>
+    <use href="#flower-mid" transform="translate(267.6 101.7) rotate(162) scale(0.78)"/>
+    <use href="#flower-mid" transform="translate(273.7 89.2) rotate(138) scale(0.83)"/>
+    <use href="#flower-light" transform="translate(278.1 97.6) rotate(116) scale(0.78)"/>
+    <use href="#flower-deep" transform="translate(289.5 107.0) rotate(125) scale(0.90)"/>
+    <use href="#flower-mid" transform="translate(344.0 69.9) rotate(239) scale(0.88)"/>
+    <use href="#flower-mid" transform="translate(326.3 71.3) rotate(22) scale(0.66)"/>
+    <use href="#flower-light" transform="translate(318.2 85.3) rotate(118) scale(1.12)"/>
+    <use href="#flower-mid" transform="translate(305.8 82.0) rotate(131) scale(0.89)"/>
+    <use href="#flower-mid" transform="translate(304.8 69.4) rotate(257) scale(0.94)"/>
+    <use href="#flower-mid" transform="translate(307.4 56.1) rotate(73) scale(1.11)"/>
+    <use href="#flower-mid" transform="translate(319.0 60.8) rotate(301) scale(0.98)"/>
+    <use href="#flower-light" transform="translate(320.6 63.8) rotate(214) scale(1.03)"/>
+    <use href="#flower-light" transform="translate(335.8 45.4) rotate(217) scale(1.12)"/>
+    <use href="#flower-mid" transform="translate(385.9 158.6) rotate(152) scale(0.86)"/>
+    <use href="#flower-mid" transform="translate(365.7 167.2) rotate(9) scale(0.68)"/>
+    <use href="#flower-light" transform="translate(358.9 190.1) rotate(190) scale(0.84)"/>
+    <use href="#flower-mid" transform="translate(352.0 191.0) rotate(277) scale(0.78)"/>
+    <use href="#flower-deep" transform="translate(332.6 177.6) rotate(151) scale(0.95)"/>
+    <use href="#bud" transform="translate(352.7 164.2) rotate(10) scale(1.05)"/>
+    <use href="#flower-mid" transform="translate(345.9 156.0) rotate(113) scale(0.83)"/>
+    <use href="#flower-light" transform="translate(355.8 162.9) rotate(174) scale(1.08)"/>
+    <use href="#bud" transform="translate(360.4 155.5) rotate(357) scale(1.08)"/>
+    <use href="#flower-deep" transform="translate(370.4 154.9) rotate(239) scale(1.08)"/>
+    <use href="#flower-mid" transform="translate(431.3 96.6) rotate(99) scale(0.77)"/>
+    <use href="#bud" transform="translate(428.2 108.4) rotate(64) scale(1.11)"/>
+    <use href="#flower-deep" transform="translate(414.3 135.5) rotate(358) scale(1.12)"/>
+    <use href="#flower-mid" transform="translate(405.8 136.6) rotate(313) scale(1.12)"/>
+    <use href="#flower-mid" transform="translate(391.2 125.2) rotate(279) scale(0.78)"/>
+    <use href="#flower-light" transform="translate(387.3 107.0) rotate(321) scale(0.76)"/>
+    <use href="#bud" transform="translate(381.4 111.8) rotate(160) scale(1.10)"/>
+    <use href="#flower-light" transform="translate(376.6 88.6) rotate(220) scale(0.66)"/>
+    <use href="#flower-light" transform="translate(389.5 79.3) rotate(325) scale(0.66)"/>
+    <use href="#flower-light" transform="translate(407.5 68.7) rotate(18) scale(0.68)"/>
+    <use href="#flower-mid" transform="translate(406.2 99.7) rotate(121) scale(0.83)"/>
+    <use href="#flower-mid" transform="translate(414.1 98.3) rotate(59) scale(0.93)"/>
+    <use href="#flower-mid" transform="translate(513.7 64.9) rotate(191) scale(0.72)"/>
+    <use href="#flower-light" transform="translate(505.6 83.7) rotate(83) scale(0.93)"/>
+    <use href="#flower-mid" transform="translate(493.7 93.8) rotate(321) scale(0.83)"/>
+    <use href="#flower-mid" transform="translate(481.2 97.7) rotate(356) scale(1.08)"/>
+    <use href="#flower-mid" transform="translate(475.4 84.2) rotate(262) scale(0.87)"/>
+    <use href="#flower-light" transform="translate(459.9 77.8) rotate(253) scale(0.81)"/>
+    <use href="#flower-light" transform="translate(467.6 74.2) rotate(117) scale(1.03)"/>
+    <use href="#bud" transform="translate(466.3 49.2) rotate(236) scale(0.95)"/>
+    <use href="#flower-mid" transform="translate(479.4 48.7) rotate(211) scale(0.90)"/>
+    <use href="#flower-mid" transform="translate(489.8 63.2) rotate(312) scale(0.77)"/>
+    <use href="#bud" transform="translate(509.2 55.1) rotate(107) scale(1.09)"/>
+    <use href="#flower-mid" transform="translate(583.2 51.6) rotate(192) scale(0.96)"/>
+    <use href="#flower-mid" transform="translate(582.1 59.5) rotate(329) scale(0.96)"/>
+    <use href="#bud" transform="translate(569.1 56.3) rotate(304) scale(0.70)"/>
+    <use href="#flower-light" transform="translate(556.7 67.2) rotate(240) scale(1.10)"/>
+    <use href="#flower-light" transform="translate(549.4 48.4) rotate(57) scale(0.82)"/>
+    <use href="#flower-mid" transform="translate(557.6 46.9) rotate(141) scale(0.93)"/>
+    <use href="#flower-light" transform="translate(567.6 30.6) rotate(317) scale(1.09)"/>
+    <use href="#flower-mid" transform="translate(588.3 38.5) rotate(86) scale(1.09)"/>
+  </g>
+
+  <!-- 4. Foreground separated flower clusters (overlapping twigs naturally) -->
+  <g>
+    <use href="#flower-light" transform="translate(481.2 163.3) rotate(192) scale(0.92)"/>
+    <use href="#flower-light" transform="translate(488.9 178.3) rotate(41) scale(0.94)"/>
+    <use href="#flower-mid" transform="translate(476.4 185.1) rotate(120) scale(0.83)"/>
+    <use href="#flower-light" transform="translate(460.1 171.5) rotate(198) scale(0.66)"/>
+    <use href="#flower-light" transform="translate(465.5 164.1) rotate(280) scale(0.75)"/>
+    <use href="#flower-deep" transform="translate(452.1 161.6) rotate(229) scale(0.98)"/>
+    <use href="#flower-light" transform="translate(463.2 157.2) rotate(123) scale(0.69)"/>
+    <use href="#flower-light" transform="translate(472.8 135.0) rotate(349) scale(0.74)"/>
+    <use href="#flower-light" transform="translate(476.7 158.8) rotate(299) scale(1.05)"/>
+    <use href="#flower-deep" transform="translate(602.9 122.6) rotate(333) scale(0.67)"/>
+    <use href="#flower-mid" transform="translate(621.4 132.8) rotate(184) scale(1.10)"/>
+    <use href="#flower-mid" transform="translate(611.2 140.4) rotate(217) scale(0.88)"/>
+    <use href="#bud" transform="translate(604.7 152.7) rotate(69) scale(0.80)"/>
+    <use href="#flower-mid" transform="translate(587.4 139.9) rotate(310) scale(0.74)"/>
+    <use href="#flower-light" transform="translate(570.8 141.2) rotate(63) scale(0.97)"/>
+    <use href="#flower-mid" transform="translate(564.2 123.0) rotate(286) scale(0.69)"/>
+    <use href="#flower-deep" transform="translate(588.3 118.0) rotate(311) scale(0.81)"/>
+    <use href="#flower-light" transform="translate(596.2 121.6) rotate(57) scale(0.64)"/>
+    <use href="#flower-mid" transform="translate(595.5 98.7) rotate(28) scale(1.03)"/>
+    <use href="#flower-light" transform="translate(616.1 102.3) rotate(73) scale(0.81)"/>
+    <use href="#flower-light" transform="translate(632.3 117.4) rotate(353) scale(1.09)"/>
+    <use href="#flower-mid" transform="translate(695.6 147.9) rotate(318) scale(0.66)"/>
+    <use href="#flower-mid" transform="translate(700.5 168.4) rotate(202) scale(1.05)"/>
+    <use href="#flower-deep" transform="translate(671.1 183.8) rotate(277) scale(0.79)"/>
+    <use href="#flower-light" transform="translate(672.1 162.2) rotate(287) scale(0.75)"/>
+    <use href="#flower-mid" transform="translate(654.1 162.8) rotate(330) scale(0.97)"/>
+    <use href="#flower-light" transform="translate(643.6 155.5) rotate(195) scale(0.71)"/>
+    <use href="#flower-mid" transform="translate(656.8 142.4) rotate(17) scale(0.73)"/>
+    <use href="#flower-light" transform="translate(670.7 136.8) rotate(10) scale(0.91)"/>
+    <use href="#flower-mid" transform="translate(680.1 134.6) rotate(12) scale(1.01)"/>
+    <use href="#flower-deep" transform="translate(690.2 135.5) rotate(335) scale(0.73)"/>
+    <use href="#flower-mid" transform="translate(756.8 149.2) rotate(247) scale(1.06)"/>
+    <use href="#flower-mid" transform="translate(750.1 150.2) rotate(250) scale(0.73)"/>
+    <use href="#flower-light" transform="translate(746.5 156.3) rotate(174) scale(0.72)"/>
+    <use href="#bud" transform="translate(726.3 161.6) rotate(84) scale(0.84)"/>
+    <use href="#flower-mid" transform="translate(736.8 145.6) rotate(26) scale(1.11)"/>
+    <use href="#flower-mid" transform="translate(727.0 134.6) rotate(354) scale(0.68)"/>
+    <use href="#bud" transform="translate(740.9 124.7) rotate(72) scale(0.71)"/>
+    <use href="#flower-mid" transform="translate(757.2 134.9) rotate(178) scale(0.92)"/>
+    <use href="#flower-mid" transform="translate(720.5 215.8) rotate(144) scale(0.78)"/>
+    <use href="#bud" transform="translate(700.6 219.9) rotate(278) scale(0.98)"/>
+    <use href="#flower-mid" transform="translate(699.4 232.1) rotate(15) scale(0.95)"/>
+    <use href="#flower-light" transform="translate(689.0 232.3) rotate(312) scale(0.97)"/>
+    <use href="#bud" transform="translate(689.7 216.3) rotate(244) scale(0.99)"/>
+    <use href="#flower-mid" transform="translate(683.2 210.2) rotate(289) scale(0.94)"/>
+    <use href="#flower-deep" transform="translate(682.9 193.5) rotate(251) scale(0.89)"/>
+    <use href="#flower-deep" transform="translate(697.7 192.9) rotate(129) scale(0.84)"/>
+    <use href="#flower-light" transform="translate(712.4 203.5) rotate(162) scale(1.05)"/>
+    <use href="#flower-mid" transform="translate(806.0 257.3) rotate(252) scale(1.12)"/>
+    <use href="#flower-mid" transform="translate(793.6 270.4) rotate(61) scale(0.63)"/>
+    <use href="#flower-deep" transform="translate(793.7 277.9) rotate(247) scale(0.84)"/>
+    <use href="#flower-mid" transform="translate(773.0 266.1) rotate(90) scale(0.97)"/>
+    <use href="#flower-mid" transform="translate(763.8 284.8) rotate(110) scale(1.10)"/>
+    <use href="#flower-light" transform="translate(765.0 253.6) rotate(335) scale(0.78)"/>
+    <use href="#flower-light" transform="translate(772.4 252.9) rotate(63) scale(0.90)"/>
+    <use href="#bud" transform="translate(773.4 247.1) rotate(3) scale(0.91)"/>
+    <use href="#flower-mid" transform="translate(770.4 238.0) rotate(350) scale(1.04)"/>
+    <use href="#flower-deep" transform="translate(795.5 232.4) rotate(70) scale(0.74)"/>
+    <use href="#flower-deep" transform="translate(795.6 242.9) rotate(57) scale(0.94)"/>
+    <use href="#flower-mid" transform="translate(867.7 222.9) rotate(6) scale(0.71)"/>
+    <use href="#flower-light" transform="translate(874.7 233.5) rotate(308) scale(0.71)"/>
+    <use href="#flower-mid" transform="translate(858.1 229.5) rotate(322) scale(0.90)"/>
+    <use href="#flower-mid" transform="translate(855.5 234.9) rotate(136) scale(1.09)"/>
+    <use href="#flower-mid" transform="translate(835.4 241.1) rotate(42) scale(0.93)"/>
+    <use href="#flower-mid" transform="translate(851.6 225.4) rotate(120) scale(0.72)"/>
+    <use href="#flower-mid" transform="translate(829.4 213.5) rotate(113) scale(0.72)"/>
+    <use href="#flower-mid" transform="translate(851.9 215.6) rotate(84) scale(0.71)"/>
+    <use href="#flower-light" transform="translate(871.3 199.7) rotate(72) scale(0.96)"/>
+    <use href="#flower-mid" transform="translate(869.3 219.0) rotate(20) scale(1.08)"/>
+    <use href="#flower-mid" transform="translate(867.2 303.4) rotate(164) scale(0.96)"/>
+    <use href="#flower-deep" transform="translate(862.6 317.2) rotate(353) scale(0.71)"/>
+    <use href="#flower-deep" transform="translate(841.8 330.1) rotate(94) scale(0.96)"/>
+    <use href="#flower-deep" transform="translate(828.0 328.2) rotate(103) scale(0.93)"/>
+    <use href="#flower-deep" transform="translate(841.2 306.1) rotate(205) scale(0.68)"/>
+    <use href="#flower-light" transform="translate(822.8 295.5) rotate(59) scale(0.85)"/>
+    <use href="#flower-deep" transform="translate(833.3 285.2) rotate(177) scale(1.09)"/>
+    <use href="#flower-light" transform="translate(842.1 305.7) rotate(192) scale(0.83)"/>
+    <use href="#flower-light" transform="translate(856.3 295.4) rotate(173) scale(0.64)"/>
+    <use href="#bud" transform="translate(853.5 396.7) rotate(330) scale(0.62)"/>
+    <use href="#flower-deep" transform="translate(846.2 399.2) rotate(89) scale(0.75)"/>
+    <use href="#flower-mid" transform="translate(846.2 414.4) rotate(228) scale(0.85)"/>
+    <use href="#bud" transform="translate(816.4 414.7) rotate(216) scale(0.88)"/>
+    <use href="#flower-light" transform="translate(827.3 392.5) rotate(322) scale(0.84)"/>
+    <use href="#flower-light" transform="translate(817.2 390.5) rotate(298) scale(0.72)"/>
+    <use href="#flower-mid" transform="translate(817.8 374.4) rotate(276) scale(0.83)"/>
+    <use href="#bud" transform="translate(835.9 378.4) rotate(271) scale(1.01)"/>
+    <use href="#flower-mid" transform="translate(849.5 383.1) rotate(349) scale(0.70)"/>
+    <use href="#flower-mid" transform="translate(762.9 321.3) rotate(141) scale(0.72)"/>
+    <use href="#flower-deep" transform="translate(753.7 325.0) rotate(37) scale(1.09)"/>
+    <use href="#flower-mid" transform="translate(753.7 340.7) rotate(83) scale(1.00)"/>
+    <use href="#flower-mid" transform="translate(740.2 334.1) rotate(0) scale(1.11)"/>
+    <use href="#flower-deep" transform="translate(729.8 324.9) rotate(177) scale(0.82)"/>
+    <use href="#flower-mid" transform="translate(738.6 315.0) rotate(1) scale(1.03)"/>
+    <use href="#bud" transform="translate(752.3 322.9) rotate(252) scale(0.92)"/>
+    <use href="#bud" transform="translate(758.4 313.3) rotate(86) scale(0.97)"/>
+    <use href="#flower-light" transform="translate(350.4 349.9) rotate(6) scale(0.73)"/>
+    <use href="#bud" transform="translate(332.8 356.3) rotate(12) scale(0.64)"/>
+    <use href="#flower-light" transform="translate(325.0 364.7) rotate(308) scale(0.69)"/>
+    <use href="#flower-mid" transform="translate(309.9 358.0) rotate(77) scale(0.83)"/>
+    <use href="#flower-light" transform="translate(316.0 338.3) rotate(189) scale(0.88)"/>
+    <use href="#flower-light" transform="translate(328.3 335.3) rotate(71) scale(0.76)"/>
+    <use href="#flower-mid" transform="translate(345.0 334.2) rotate(346) scale(0.97)"/>
+    <use href="#flower-light" transform="translate(548.7 447.4) rotate(67) scale(0.86)"/>
+    <use href="#flower-mid" transform="translate(539.0 457.2) rotate(100) scale(0.85)"/>
+    <use href="#flower-light" transform="translate(527.7 452.4) rotate(40) scale(0.69)"/>
+    <use href="#flower-light" transform="translate(515.8 453.4) rotate(237) scale(0.93)"/>
+    <use href="#flower-mid" transform="translate(510.0 441.7) rotate(171) scale(0.88)"/>
+    <use href="#flower-light" transform="translate(527.4 436.4) rotate(158) scale(1.07)"/>
+    <use href="#flower-light" transform="translate(540.7 433.9) rotate(23) scale(0.87)"/>
+    <use href="#flower-deep" transform="translate(590.4 428.2) rotate(263) scale(0.93)"/>
+    <use href="#flower-mid" transform="translate(585.7 428.5) rotate(88) scale(1.10)"/>
+    <use href="#flower-deep" transform="translate(578.7 432.5) rotate(97) scale(0.70)"/>
+    <use href="#flower-light" transform="translate(571.9 430.2) rotate(67) scale(0.88)"/>
+    <use href="#flower-light" transform="translate(577.6 420.2) rotate(222) scale(1.09)"/>
+    <use href="#flower-mid" transform="translate(589.6 418.1) rotate(211) scale(1.00)"/>
+  </g>
+
+  <!-- 5. Stray blossoms & drifting petals near twigs -->
+  <use href="#flower-light" transform="translate(245 270) rotate(0) scale(0.72)"/>
+  <use href="#petal" transform="translate(375 245) rotate(57) scale(0.65)"/>
+  <use href="#flower-light" transform="translate(488 295) rotate(114) scale(0.75)"/>
+  <use href="#petal" transform="translate(632 318) rotate(171) scale(0.7)"/>
+  <use href="#flower-light" transform="translate(446 365) rotate(228) scale(0.68)"/>
+  <use href="#petal" transform="translate(288 405) rotate(285) scale(0.62)"/>
+  <use href="#flower-light" transform="translate(644 468) rotate(342) scale(0.65)"/>
+  <use href="#petal" transform="translate(765 448) rotate(39) scale(0.7)"/>
+</svg>

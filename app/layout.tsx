@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   description:
     "Seasonal interactive portfolio of Zeghdar Majd Takai Eddine — Web Development, AI/ML Engineering, Experience, and Certificates.",
   icons: {
-    icon: "/elklb.webp",
+    icon: [{ url: "/favicons/fall.svg", type: "image/svg+xml" }],
   },
 };
 

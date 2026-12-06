@@ -121,6 +121,27 @@ function getServerSnapshotString(): string {
   return "auto:winter:winter";
 }
 
+function updateFavicon(season: Season) {
+  const href = `/favicons/${season}.svg`;
+  const existing = document.querySelectorAll<HTMLLinkElement>(
+    'link[rel="icon"], link[rel="shortcut icon"]'
+  );
+
+  if (existing.length > 0) {
+    existing.forEach((link) => {
+      link.type = "image/svg+xml";
+      link.href = href;
+    });
+    return;
+  }
+
+  const link = document.createElement("link");
+  link.rel = "icon";
+  link.type = "image/svg+xml";
+  link.href = href;
+  document.head.appendChild(link);
+}
+
 export function SeasonProvider({ children }: { children: React.ReactNode }) {
   const snapshot = useSyncExternalStore(
     subscribeToSeason,
@@ -133,9 +154,10 @@ export function SeasonProvider({ children }: { children: React.ReactNode }) {
   const season: Season = isValidSeason(seasonPart) ? seasonPart : "winter";
   const realSeason: Season = isValidSeason(realPart) ? realPart : "winter";
 
-  // Keep root HTML attribute synchronized with active season
+  // Keep root HTML attribute and browser favicon synchronized with active season
   useEffect(() => {
     document.documentElement.dataset.season = season;
+    updateFavicon(season);
   }, [season]);
 
   // Periodically check if the real calendar season crossed a boundary while open

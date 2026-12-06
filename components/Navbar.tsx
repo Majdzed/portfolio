@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
+  CalendarClock,
   ChevronDown,
   ExternalLink,
   Flower2,
@@ -15,7 +16,7 @@ import {
   Sun,
   X,
 } from "lucide-react";
-import { useSeason, type Season } from "@/context/SeasonContext";
+import { SEASON_META, useSeason, type Season } from "@/context/SeasonContext";
 import { GithubIcon, LinkedinIcon } from "@/components/Icons";
 
 const SEASON_OPTIONS: {
@@ -64,7 +65,7 @@ const SOCIAL_LINKS = [
 
 export default function Navbar() {
   const pathname = usePathname();
-  const { season, setSeason } = useSeason();
+  const { season, mode, realSeason, setSeason, setAutoMode } = useSeason();
   const [socialOpen, setSocialOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const socialRef = useRef<HTMLDivElement>(null);
@@ -256,6 +257,28 @@ export default function Navbar() {
               borderColor: "var(--border-subtle)",
             }}
           >
+            <button
+              type="button"
+              onClick={setAutoMode}
+              aria-pressed={mode === "auto"}
+              title={`Auto-detect real season (currently ${SEASON_META[realSeason].label})`}
+              className="flex items-center gap-1 rounded-lg px-2 py-1 text-xs font-medium transition-all duration-200"
+              style={{
+                backgroundColor:
+                  mode === "auto" ? "var(--accent-soft)" : "transparent",
+                color: mode === "auto" ? "var(--accent)" : "var(--text-muted)",
+              }}
+            >
+              <CalendarClock className="h-3.5 w-3.5 shrink-0" />
+              <span className="hidden sm:inline">Auto</span>
+            </button>
+
+            <span
+              aria-hidden="true"
+              className="mx-0.5 h-4 w-px"
+              style={{ backgroundColor: "var(--border-subtle)" }}
+            />
+
             {SEASON_OPTIONS.map((option) => {
               const Icon = option.icon;
               const isActive = season === option.id;
@@ -263,9 +286,9 @@ export default function Navbar() {
                 <button
                   key={option.id}
                   type="button"
-                  title={option.title}
+                  title={`${option.title} (${SEASON_META[option.id].dateRange})`}
                   onClick={() => setSeason(option.id)}
-                  aria-pressed={isActive}
+                  aria-pressed={mode === "manual" && isActive}
                   className="flex items-center gap-1 rounded-lg px-2 py-1 text-xs font-medium transition-all duration-200"
                   style={{
                     backgroundColor: isActive ? "var(--accent)" : "transparent",
@@ -275,7 +298,7 @@ export default function Navbar() {
                   }}
                 >
                   <Icon className="h-3.5 w-3.5 shrink-0" />
-                  <span className={isActive ? "inline" : "hidden sm:inline"}>
+                  <span className={isActive ? "inline" : "hidden xl:inline"}>
                     {option.label}
                   </span>
                 </button>

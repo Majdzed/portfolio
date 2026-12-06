@@ -53,7 +53,7 @@ const QUICK_STATS = [
 ] as const;
 
 export default function HeroIntro() {
-  const { season, meta, cycleSeason } = useSeason();
+  const { season, mode, meta, cycleSeason } = useSeason();
   const SeasonIcon = SEASON_ICONS[season];
 
   return (
@@ -65,7 +65,7 @@ export default function HeroIntro() {
           <button
             type="button"
             onClick={cycleSeason}
-            title="Click to cycle through seasons"
+            title="Click to switch seasonal theme (or use Auto in the top bar)"
             className="inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-medium transition-transform hover:scale-[1.02]"
             style={{
               backgroundColor: "var(--accent-soft)",
@@ -76,6 +76,7 @@ export default function HeroIntro() {
             <SeasonIcon className="h-3.5 w-3.5" />
             <span>
               {meta.label} · {meta.tagline}
+              {mode === "auto" ? " · Auto" : ""}
             </span>
           </button>
 
@@ -174,7 +175,7 @@ export default function HeroIntro() {
                   color: "var(--accent)",
                 }}
               >
-                season: {season}
+                season: {season} ({mode})
               </span>
             </div>
 
